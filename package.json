@@ -1,0 +1,23 @@
+{
+  "name": "my_project",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@ai-sdk/google": "^3.0.10",
+    "@ai-sdk/groq": "^3.0.11",
+    "@openai/agents": "^0.4.0",
+    "@openai/agents-extensions": "^0.4.0",
+    "dotenv": "^17.2.3",
+    "groq-sdk": "^0.37.0",
+    "install": "^0.13.0",
+    "npm": "^11.7.0",
+    "zod": "^4.3.5"
+  }
+}
